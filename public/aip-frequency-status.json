@@ -1,6 +1,6 @@
 {
   "state": "failed",
-  "attemptedAt": "2026-12-10T19:37:49.907Z",
+  "attemptedAt": "2026-12-11T20:48:49.847Z",
   "effectiveDate": "2026-11-26",
-  "error": "Previously covered restriction missing: END361. Review its published removal."
+  "error": "Command failed: curl --silent --show-error --location --fail --max-time 25 --retry 2 --output /tmp/flightplanner-source-p8lc6x/source --write-out %{http_code} %{url_effective} https://nedlasting.geonorge.no/fmedatastreaming/ATOM-feeds/AdministrativeEnheterFylker_AtomFeedGEOJSON.fmw?token=13f1a2e9c53d2ba77b527954b767e563213aaf3b\ncurl: (22) The requested URL returned error: 500\ncurl: (22) The requested URL returned error: 500\ncurl: (22) The requested URL returned error: 500\n"
 }
